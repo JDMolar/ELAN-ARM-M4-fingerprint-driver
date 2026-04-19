@@ -1,5 +1,13 @@
 # Elan 0c5e Fingerprint Driver for HP ProBook 445 G8
 
+> **⚠️ Disclaimer**
+>
+> This repository was created with the assistance of AI (Gemini). The contents are provided as-is for educational and reference purposes.
+>
+> **Use it as you wish, use it at your own risk.**
+>
+> While this configuration works on my HP ProBook 445 G8 running Arch Linux (Omarchy), results may vary depending on your specific hardware, software version, and system configuration. Always back up your system before making changes to authentication mechanisms.
+
 This repository contains the configuration files and scripts to set up the Elan ELAN:ARM-M4 (04f3:0c5e) fingerprint sensor on Arch Linux (Omarchy).
 
 ## Device Information
@@ -98,4 +106,6 @@ fprintd-delete $USER
 
 ## License
 
-Scripts are provided as-is for personal use.
+This project is released under the [MIT License](LICENSE).
+
+The scripts and configuration files in this repository are provided "as is", without warranty of any kind, express or implied. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability arising from the use of these materials.
