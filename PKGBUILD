@@ -4,7 +4,7 @@
 pkgname=libfprint-2-tod1-elan-0c5e
 pkgver=0.0.1
 pkgrel=1
-pkgdesc="Proprietary driver for the Elan 04f3:0c5e fingerprint reader (ARM-M4), modified for TUF A15"
+pkgdesc="Proprietary driver for the Elan ELAN:ARM-M4 fingerprint reader (04f3:0c5e)"
 arch=('x86_64')
 url="https://github.com/TonyHoyle/libfprint-2-tod1-elan"
 license=('custom')
@@ -35,7 +35,7 @@ package() {
 SUBSYSTEM=="usb", ATTRS{idVendor}=="04f3", ATTRS{idProduct}=="0c4b", ATTRS{dev}=="*", TEST=="power/control", ATTR{power/control}="auto", MODE="0660", GROUP="plugdev"
 SUBSYSTEM=="usb", ATTRS{idVendor}=="04f3", ATTRS{idProduct}=="0c4b", ENV{LIBFPRINT_DRIVER}="Elan Fingerprint Sensor"
 
-# Elan Fingerprint Sensor 0c5e (HP ProBook 445 G8)
+# Elan Fingerprint Sensor 0c5e (ELAN:ARM-M4)
 SUBSYSTEM=="usb", ATTRS{idVendor}=="04f3", ATTRS{idProduct}=="0c5e", ATTRS{dev}=="*", TEST=="power/control", ATTR{power/control}="auto", MODE="0660", GROUP="plugdev"
 SUBSYSTEM=="usb", ATTRS{idVendor}=="04f3", ATTRS{idProduct}=="0c5e", ENV{LIBFPRINT_DRIVER}="Elan Fingerprint Sensor"
 EOF

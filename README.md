@@ -92,6 +92,14 @@ Delete all fingerprints:
 fprintd-delete $USER
 ```
 
+## Tested On
+
+| Laptop Model | OS | Device ID | Status |
+|--------------|-----|-----------|--------|
+| HP ProBook 445 G8 Notebook PC | Arch Linux (Omarchy) | 04f3:0c5e (ELAN:ARM-M4) | ✅ Working |
+
+> **Note for Omarchy users**: You can also sign in from the lock screen using `omarchy-setup-fingerprint`.
+
 ## Notes
 
 - The `libfprint-elanmoc2-git` package includes community patches for Elan MOC2 sensors

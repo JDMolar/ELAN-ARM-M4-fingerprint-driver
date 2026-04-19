@@ -1,6 +1,6 @@
 #!/bin/bash
 # Elan 0c5e Fingerprint Driver Installation Script
-# For HP ProBook 445 G8 and similar laptops with Elan ELAN:ARM-M4 (04f3:0c5e)
+# For devices with Elan ELAN:ARM-M4 fingerprint sensor (04f3:0c5e)
 
 echo "=========================================="
 echo "Elan 0c5e Fingerprint Driver Installer"
